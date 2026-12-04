@@ -18,7 +18,7 @@ I'm a Full Stack Developer (React & Spring Boot) who started my career in QA, wh
 
 - 🔭 **Currently working on:** A Full Stack Job Portal using React, Spring Boot, and MySQL
 - 🌱 **Currently learning:** Spring Security (JWT) and React best practices
-- 📫 **How to reach me:** [mailmeatpratibhapriyajha@gmail.com](mailto:mailmeatpratibhapriyajha@gmail.com)
+- 📫 **How to reach me:** [mail me at pratibhapriyajha@gmail.com](mailto:mailmeat pratibhapriyajha@gmail.com)
 
 ## 💼 Experience
 
