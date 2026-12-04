@@ -100,11 +100,10 @@ I'm a Full Stack Developer (React & Spring Boot) who started my career in QA, wh
 | [**Project Management Tool**](https://github.com/Pratibhajha2968/YOUR-PM-REPO-NAME) | Web app to create projects, assign tasks, track progress and manage team workflows | React, Spring Boot, MySQL |
 | [**Frontend-Projects**](https://github.com/Pratibhajha2968/Frontend-Projects) | Collection of HTML, CSS, JavaScript and React mini projects | HTML, CSS, JS, React |
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pratibhajha2968&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratibhajha2968&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://ghchart.rshah.org/F7B93E/Pratibhajha2968" alt="Pratibha's GitHub contribution chart" />
 </p>
 
 ---
