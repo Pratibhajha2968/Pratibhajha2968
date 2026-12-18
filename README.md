@@ -96,6 +96,6 @@ const pratibha = {
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2410c,100:f7b731&height=120&section=footer" alt="footer" width="100%" />
 
 </div>
