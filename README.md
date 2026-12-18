@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Pratibha 👋
-### Java Full Stack Developer | React & Spring Boot
+### QA | Java Full Stack Developer | React & Spring Boot
 
 <a href="https://github.com/Pratibhajha2968">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F7B731&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Pratibha;Java+Full+Stack+Developer;Building+with+React+%26+Spring+Boot;Turning+ideas+into+clean%2C+scalable+apps" alt="Typing SVG" />
