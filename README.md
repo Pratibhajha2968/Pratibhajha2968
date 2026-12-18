@@ -65,7 +65,7 @@ const pratibha = {
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" width="100%" />
+<img src="https://raw.githubusercontent.com/Pratibhajha2968/Pratibhajha2968/main/profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" width="100%" />
 
 </div>
 
