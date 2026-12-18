@@ -1,10 +1,10 @@
-<!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=230&section=header&text=Pratibha%20Jha&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20React%20%26%20Spring%20Boot&descAlignY=58&descSize=20" width="100%" />
+# Hi there, I'm Pratibha 👋
+### Java Full Stack Developer | React & Spring Boot
 
 <a href="https://github.com/Pratibhajha2968">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F7B731&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Pratibha+%F0%9F%91%8B;Java+Full+Stack+Developer+%E2%98%95;Building+with+React+%26+Spring+Boot+%F0%9F%9A%80;Turning+ideas+into+clean%2C+scalable+apps+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F7B731&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Pratibha;Java+Full+Stack+Developer;Building+with+React+%26+Spring+Boot;Turning+ideas+into+clean%2C+scalable+apps" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -12,26 +12,19 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Pratibhajha2968&label=Profile%20Views&color=ff9a00&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/Pratibhajha2968?style=for-the-badge&logo=github&color=0d1117&labelColor=ff9a00)
 
+<br/>
+
+<img src="./fish.svg" alt="Animated fish swimming" width="100%" />
+
 </div>
 
 ---
 
 ## 👩‍💻 About Me
 
-```js
-const pratibha = {
-  role: "Java Full Stack Developer",
-  pronouns: "she/her",
-  currentlyBuilding: "Full Stack Job Portal (React + Spring Boot + MySQL)",
-  currentlyLearning: ["Spring Security (JWT)", "React Best Practices", "System Design"],
-  funFact: "I turn coffee into code ☕",
-  reachMe: "mailmeatpratibhapriyajha@gmail.com"
-};
-```
-
-- 🔭 Working on a **Full Stack Job Portal** using React, Spring Boot & MySQL
-- 🌱 Learning **Spring Security (JWT)** and **React best practices**
-- 💬 Ask me about **Java, React, Spring Boot, REST APIs**
+- 🔭 Currently building a **Full Stack Job Portal** with React, Spring Boot and MySQL
+- 🌱 Currently learning **Spring Security (JWT)** and **React best practices**
+- 💬 Ask me about **Java, React, Spring Boot and REST APIs**
 - 📫 Reach me: [mailmeatpratibhapriyajha@gmail.com](mailto:mailmeatpratibhapriyajha@gmail.com)
 
 ---
@@ -40,7 +33,17 @@ const pratibha = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,java,spring,react,mysql,git,github,postman,vscode,intellij&perline=6&theme=dark" />
+### 🎨 Frontend
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend" />
+
+### ⚙️ Backend
+<img src="https://skillicons.dev/icons?i=java,spring&theme=dark" alt="Backend" />
+
+### 🗄️ Database
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database" />
+
+### 🧰 Tools
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea&theme=dark" alt="Tools" />
 
 </div>
 
@@ -50,12 +53,11 @@ const pratibha = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Pratibhajha2968&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratibhajha2968&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratibhajha2968&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Pratibhajha2968&theme=tokyonight&hide_border=true&background=0d1117" />
+<img src="https://streak-stats.demolab.com?user=Pratibhajha2968&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats" />
 
 </div>
 
@@ -64,9 +66,15 @@ const pratibha = {
 ## 🧊 3D Contribution Graph
 
 <div align="center">
+<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
+</div>
 
-<img src="https://raw.githubusercontent.com/Pratibhajha2968/Pratibhajha2968/main/profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" width="100%" />
+---
 
+## 🐍 Contribution Eater
+
+<div align="center">
+<img src="./profile-3d-contrib/snake-dark.svg" alt="Animated eater of contribution squares" width="100%" />
 </div>
 
 ---
@@ -74,14 +82,12 @@ const pratibha = {
 ## 📌 Featured Projects
 
 <div align="center">
-
 <a href="https://github.com/Pratibhajha2968/Frontend-Projects">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pratibhajha2968&repo=Frontend-Projects&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pratibhajha2968&repo=Frontend-Projects&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Frontend-Projects" />
 </a>
 <a href="https://github.com/Pratibhajha2968/React-Time">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pratibhajha2968&repo=React-Time&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pratibhajha2968&repo=React-Time&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="React-Time" />
 </a>
-
 </div>
 
 ---
@@ -89,13 +95,6 @@ const pratibha = {
 ## 🤝 Let's Connect
 
 <div align="center">
-
-<a href="mailto:mailmeatpratibhapriyajha@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/Pratibhajha2968"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c2410c,100:f7b731&height=120&section=footer" alt="footer" width="100%" />
-
+<a href="mailto:mailmeatpratibhapriyajha@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://github.com/Pratibhajha2968"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
