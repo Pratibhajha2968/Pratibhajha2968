@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c2410c"/>
+      <stop offset="0.55" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#f7b731"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="230" fill="url(#bg)"/>
+
+  <path fill="#ffffff" fill-opacity="0.12"
+        d="M-200 160 C -50 110 150 210 300 160 S 650 110 800 160 S 1100 210 1200 160 V230 H-200 Z">
+    <animateTransform attributeName="transform" type="translate"
+                      values="0 0; -120 10; 0 0" dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path fill="#0d1117" fill-opacity="0.35"
+        d="M-200 190 C -50 150 150 230 300 190 S 650 150 800 190 S 1100 230 1200 190 V230 H-200 Z">
+    <animateTransform attributeName="transform" type="translate"
+                      values="-100 0; 0 -8; -100 0" dur="9s" repeatCount="indefinite"/>
+  </path>
+
+  <text x="500" y="105" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="58" font-weight="700" fill="#ffffff">Pratibha Jha</text>
+  <text x="500" y="145" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="20" fill="#fff7ed">Full Stack Developer | React &amp; Spring Boot</text>
+</svg>
