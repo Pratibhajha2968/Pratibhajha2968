@@ -33,17 +33,21 @@
 
 <div align="center">
 
-### 🎨 Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend" />
+<h3>🎨 Frontend</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" />
 
-### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=java,spring&theme=dark" alt="Backend" />
+<h3>⚙️ Backend</h3>
+<img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,nodejs,express" alt="Java, Spring Boot, Python, FastAPI, Node.js, Express" />
 
-### 🗄️ Database
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database" />
+<h3>🗄️ Database</h3>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="MySQL, PostgreSQL, MongoDB" />
 
-### 🧰 Tools
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea&theme=dark" alt="Tools" />
+<h3>🧪 Testing</h3>
+<img src="https://skillicons.dev/icons?i=selenium,postman" alt="Selenium, Postman" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="48" height="48" />
+
+<h3>🧰 Tools</h3>
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,vscode,idea" alt="Git, GitHub, Docker, AWS, Vercel, VS Code, IntelliJ IDEA" />
 
 </div>
 
