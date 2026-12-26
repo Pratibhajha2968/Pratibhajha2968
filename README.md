@@ -104,10 +104,10 @@
   <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/pratibhajha2589"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
   <a href="https://personal-portfolio-kohl-nine-41.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio1-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio1" />
+  <img src="https://img.shields.io/badge/Portfolio 1-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio1" />
 </a>
 
 <a href="https://personal-portfolio-kohl-nine-41.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio2-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio2" />
+  <img src="https://img.shields.io/badge/Portfolio 2-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio2" />
 </a>
 </div>
